@@ -26,6 +26,7 @@ function heatmap(days) {
 }
 
 export default function (eleventyConfig) {
+  eleventyConfig.addPassthroughCopy("src/visits.js");
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/img");
   eleventyConfig.addPassthroughCopy("src/archive");
